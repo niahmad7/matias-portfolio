@@ -1,0 +1,103 @@
+.about_section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  background-color: #141410;
+  padding: 50px 0px;
+}
+
+.abt_para {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+  font-size: 40px;
+  line-height: 1.6;
+}
+
+.abt_buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.abt_btn {
+  background-color: transparent;
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(35, 35, 35);
+  color: whitesmoke;
+  padding: 20px 30px;
+  font-size: 16px;
+}
+
+.abt_btn:active {
+  background-color: #c9f31d;
+  color: black;
+}
+
+.persnal_info {
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  background-color: #181717;
+  border-radius: 10px;
+  padding: 50px;
+}
+
+.img_box{
+    width: 50%;
+}
+
+.right_column {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 20px;
+}
+
+.persnal_info h3 {
+  color: whitesmoke;
+  font-size: 28px;
+}
+
+.persnal_info p {
+  color: rgb(186, 183, 183);
+  width: 60%;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.contact_info1 {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.contact_info1 div {
+  width: 50%;
+  background-color: #1d1d1d;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.contact_info2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background-color: #1d1d1d;
+}
+
+.contact_info2 div {
+  width: 50%;
+  background-color: #1d1d1d;
+  border-radius: 10px;
+  padding: 20px;
+}
